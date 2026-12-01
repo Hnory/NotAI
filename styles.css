@@ -3,19 +3,19 @@ html {
   transition: 1s;
   padding: 1px;
   margin: 1px;
-  color: #50ea5d;
-  border: inset 2px #7e3b12;
+  color: MintCream;
+  border: inset 2px MintCream;
   border-radius: 1px;
 }
 h1 {
-  color: #50ea5d;
+  color: MintCream;
 }
 h1:hover {
-  color: #00ff16;
+  color: HoneyDew;
 }
 h2 {
-  color: #3ad947;
+  color: MintCream;
 }
 h2:hover {
-  color: #00ff16;
+  color: HoneyDew;
 }
