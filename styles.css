@@ -4,7 +4,6 @@ html {
   padding: 1px;
   margin: 1px;
   color: MintCream;
-  border: inset 2px MintCream;
   border-radius: 1px;
 }
 h1 {
@@ -18,4 +17,14 @@ h2 {
 }
 h2:hover {
   color: HoneyDew;
+}
+.box {
+  border: inset 2px MintCream;
+  padding: 5px;
+  margin: 3px;
+}
+.button {
+  border: outset 1px MintCream;
+  padding: 5px;
+  margin: 3px 10px 5px 10px;
 }
