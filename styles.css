@@ -1,7 +1,13 @@
 html {
   background-color: #652a05;
   transition: 1s;
+  padding: 1px;
+  margin: 1px;
+  color: #50ea5d;
 }
 h1 {
   color: #50ea5d;
+}
+h1:hover {
+  color: #00ff16;
 }
