@@ -29,6 +29,7 @@ p:hover {
 a {
   color: Lime;
   transition: 1s;
+  text-decoration: none;
 }
 a:hover {
   color: LimeGreen;
