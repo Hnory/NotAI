@@ -26,6 +26,13 @@ p {
 p:hover {
   color: PaleGreen;
 }
+a {
+  color: Lime;
+  transition: 1s;
+}
+a:hover {
+  color: LimeGreen;
+}
 .box {
   border: inset 2px MintCream;
   padding: 5px;
