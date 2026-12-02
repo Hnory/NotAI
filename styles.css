@@ -1,8 +1,8 @@
 html {
   background-color: MintCream;
   transition: 1s;
-  padding: 1px;
-  margin: 1px;
+  padding: 10px;
+  margin: 10px;
   color: GoldenRod;
 }
 h1, h2, h3, p {
