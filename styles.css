@@ -8,6 +8,7 @@ html {
 h1, h2, h3, p {
   transition: 1s;
   color: GoldenRod;
+  margin: 15px;
 }
 h1:hover, h2:hover, h3:hover, p:hover {
   color: DarkGoldenRod;
@@ -23,7 +24,7 @@ a:hover {
 .box {
   border: inset 2px GoldenRod;
   padding: 5px;
-  margin: 3px;
+  margin: 10%;
   border-radius: 3px;
 }
 .button {
