@@ -6,15 +6,24 @@ html {
   color: MintCream;
 }
 h1 {
+  transition: 1s;
   color: MintCream;
 }
 h1:hover {
   color: PaleGreen;
 }
 h2 {
+  transition: 1s;
   color: MintCream;
 }
 h2:hover {
+  color: PaleGreen;
+}
+p {
+  transition: 1s;
+  color: MintCream;
+}
+p:hover {
   color: PaleGreen;
 }
 .box {
