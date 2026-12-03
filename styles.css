@@ -4,6 +4,10 @@ html {
   padding: 10px;
   margin: 10px;
   color: GoldenRod;
+  font-family: roboto;
+}
+h1 {
+  background-color: DodgerBlue;
 }
 h1, h2, h3, p {
   transition: 1s;
@@ -26,9 +30,11 @@ a:hover {
   padding: 5px;
   margin: 10%;
   border-radius: 3px;
+  background-color: DodgerBlue;
 }
 .button {
   border: outset 1px GoldenRod;
+  background-color: GoldenRod;
   padding: 5px;
   margin: 3px 10px 5px 10px;
   border-radius: 10px;
