@@ -7,7 +7,7 @@ html {
   font-family: roboto;
 }
 h1 {
-  background-color: DodgerBlue;
+  background-color: Cyan;
 }
 h1, h2, h3, p {
   transition: 1s;
@@ -30,7 +30,7 @@ a:hover {
   padding: 5px;
   margin: 10% 5%;
   border-radius: 3px;
-  background-color: DodgerBlue;
+  background-color: Cyan;
 }
 .button {
   border: outset 1px GoldenRod;
