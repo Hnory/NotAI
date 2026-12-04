@@ -21,7 +21,7 @@ p {
   color: var(--fontColor);
 }
 h1:hover, h2:hover, h3:hover, p:hover {
-  color: var(--accent);
+  color: black;
 }
 a {
   color: var(--fontColor);
@@ -29,7 +29,7 @@ a {
   text-decoration: none;
 }
 a:hover {
-  color: var(--accent);
+  color: black;
 }
 .box {
   border: inset 2px var(--accent);
