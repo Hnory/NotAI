@@ -33,9 +33,14 @@ a:hover {
   background-color: #F7E3D4;
 }
 .button {
-  border: outset 1px #342E09;
+  border: outset 3px #342E09;
   background-color: #F7E3D4;
   padding: 5px;
   margin: 3px 10px 5px 10px;
   border-radius: 10px;
+}
+.button:hover {
+  padding: 10px;
+  margin: 3px 10px 5px 10px;
+  border-radius: 2px;
 }
