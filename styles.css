@@ -1,40 +1,49 @@
+:root {
+  --hfc: #FC7307; /*Header Font Color*/
+  --fontColor: #342E09;
+  --bbc: #FBA90A; /*Back Background Color*/
+  --fbc: #F7E3D4; /*Front Background Color*/
+  --accent: #FDDC22;
+}
 html {
-  background-color: #121149;
+  background-color: var(bbc);
   transition: 1s;
   padding: 10px;
   margin: 10px;
-  color: #121149;
+  color: var(hfc);
   font-family: courier-new;
-}
-h1, h2 {
-  background-color: #121149;
 }
 h1, h2, h3, p {
   transition: 1s;
-  color: #6f7ac5;
   margin: 15px;
 }
+h1, h2 {
+  background-color: var(hfc);
+}
+p {
+  color: var(fontColor);
+}
 h1:hover, h2:hover, h3:hover, p:hover {
-  color: #FDDC22;
+  color: var(accent);
 }
 a {
-  color: #FC7307;
+  color: var(fontColor);
   transition: 1s;
   text-decoration: none;
 }
 a:hover {
-  color: #FDDC22;
+  color: var(accent);
 }
 .box {
-  border: inset 2px #342E09;
+  border: inset 2px var(accent);
   padding: 5px;
   margin: 1% 10%;
   border-radius: 3px;
-  background-color: #F7E3D4;
+  background-color: var(fbc);
 }
 .button {
-  border: outset 3px #342E09;
-  background-color: #F7E3D4;
+  border: outset 3px var(accent);
+  background-color: var(fbc);
   padding: 5px;
   margin: 3px 10px 5px 10px;
   border-radius: 10px;
