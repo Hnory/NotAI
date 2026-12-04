@@ -1,17 +1,17 @@
 html {
-  background-color: #00a70c;
+  background-color: #121149;
   transition: 1s;
   padding: 10px;
   margin: 10px;
-  color: #00a70c;
-  font-family: comfortaa;
+  color: #121149;
+  font-family: courier-new;
 }
 h1, h2 {
-  background-color: #80b0b2;
+  background-color: #121149;
 }
 h1, h2, h3, p {
   transition: 1s;
-  color: #090d32;
+  color: #6f7ac5;
   margin: 15px;
 }
 h1:hover, h2:hover, h3:hover, p:hover {
