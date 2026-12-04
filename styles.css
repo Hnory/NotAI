@@ -1,40 +1,40 @@
 html {
-  background-color: MintCream;
+  background-color: #FBA90A;
   transition: 1s;
   padding: 10px;
   margin: 10px;
-  color: GoldenRod;
+  color: #FC7307;
   font-family: roboto;
 }
 h1 {
-  background-color: Cyan;
+  background-color: #F7E3D4;
 }
 h1, h2, h3, p {
   transition: 1s;
-  color: GoldenRod;
+  color: #FC7307;
   margin: 15px;
 }
 h1:hover, h2:hover, h3:hover, p:hover {
-  color: DarkGoldenRod;
+  color: #FDDC22;
 }
 a {
-  color: Lime;
+  color: #FC7307;
   transition: 1s;
-  text-decoration: SeaGreen;
+  text-decoration: none;
 }
 a:hover {
-  color: ForestGreen;
+  color: #FDDC22;
 }
 .box {
-  border: inset 2px GoldenRod;
+  border: inset 2px #342E09;
   padding: 5px;
-  margin: 5% 10%;
+  margin: 1% 10%;
   border-radius: 3px;
-  background-color: Cyan;
+  background-color: #F7E3D4;
 }
 .button {
-  border: outset 1px GoldenRod;
-  background-color: GoldenRod;
+  border: outset 1px #342E09;
+  background-color: #F7E3D4;
   padding: 5px;
   margin: 3px 10px 5px 10px;
   border-radius: 10px;
