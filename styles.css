@@ -6,11 +6,11 @@
   --accent: #FDDC22;
 }
 html {
-  background-color: var(bbc);
+  background-color: var(--bbc);
   transition: 1s;
   padding: 10px;
   margin: 10px;
-  color: var(hfc);
+  color: var(--hfc);
   font-family: courier-new;
 }
 h1, h2, h3, p {
@@ -18,32 +18,32 @@ h1, h2, h3, p {
   margin: 15px;
 }
 h1, h2 {
-  background-color: var(hfc);
+  background-color: var(--hfc);
 }
 p {
-  color: var(fontColor);
+  color: var(--fontColor);
 }
 h1:hover, h2:hover, h3:hover, p:hover {
-  color: var(accent);
+  color: var(--accent);
 }
 a {
-  color: var(fontColor);
+  color: var(--fontColor);
   transition: 1s;
   text-decoration: none;
 }
 a:hover {
-  color: var(accent);
+  color: var(--accent);
 }
 .box {
-  border: inset 2px var(accent);
+  border: inset 2px var(--accent);
   padding: 5px;
   margin: 1% 10%;
   border-radius: 3px;
-  background-color: var(fbc);
+  background-color: var(--fbc);
 }
 .button {
-  border: outset 3px var(accent);
-  background-color: var(fbc);
+  border: outset 3px var(--accent);
+  background-color: var(--fbc);
   padding: 5px;
   margin: 3px 10px 5px 10px;
   border-radius: 10px;
