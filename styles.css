@@ -17,9 +17,6 @@ h1, h2, h3, p {
   transition: 1s;
   margin: 15px;
 }
-h1, h2 {
-  background-color: var(--hfc);
-}
 p {
   color: var(--fontColor);
 }
