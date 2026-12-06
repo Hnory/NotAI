@@ -2,7 +2,6 @@
 <h2>We want to make a way for people to certify that their original work is <b>NOT AI</b>.</h2>
 
   <br>
-  
   <h3>How do we plan to do this?</h3>
 <p>
   1. You submit your work and proof that <b>YOU</b> made it and <b>NOT AI</b>, e.g. drafts, work, blueprints, etc. (you can also do step 4 here)<br>
@@ -17,6 +16,7 @@
 <h3>More: </h3>
 <p>
 We will NEVER share anything besides what you deignate as the "final shared project" to anyone outisde of our team. <br>
-We will NEVER use AI for our operations in any way, unless the community agrees that it is necessary. (probably for detection)<br>
+We will NEVER use AI for our operations in any way.<br>
+WE will LISTEN to community feedback, and try out best to implement it.<br>
 We support a world where human creativity is the primary output, not mass-produced AI generated low-quality work.
 </p>
