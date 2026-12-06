@@ -34,15 +34,12 @@
         for (let file of data) {
         let imgSource = '';
         try {
-          const pageText = await (await fetch(file.path)).text()
+          const pageText = await (await fetch(file.path)).text();
           imgSource =  (new DOMParser().parseFromString(pageText, 'text/html').querySelector('img')).src;
         } catch (err) {/*idc*/}
     
         htmlString += `
-            <td>
-            <a href="${file.path}">${file.name}</a>
-            ${imgSource ? `<img src="${imgSource}" alt="${file.name}">` : ''}
-            </td>`;
+            <td><a href="${file.path}">${file.name} ${imgSource ? `<img src="${imgSource}" alt="${file.name}">` : ''}</a></td>`;
         }
         document.getElementsByTagName('table')[0].innerHTML = htmlString;
         })()
